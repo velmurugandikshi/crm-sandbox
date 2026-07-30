@@ -1,0 +1,4 @@
+﻿import { Box, Chip } from '@mui/material'
+const status = { Completed: ['#047857','#ECFDF5'], Approved: ['#047857','#ECFDF5'], Active: ['#047857','#ECFDF5'], 'In Progress': ['#1D4ED8','#EFF6FF'], Pending: ['#B45309','#FFFBEB'], Draft: ['#475569','#F1F5F9'], Overdue: ['#B91C1C','#FEF2F2'], Rejected: ['#B91C1C','#FEF2F2'], Cancelled: ['#475569','#F1F5F9'] }
+export function StatusChip({ value }) { const style = status[value] || ['#6D28D9','#F5F3FF']; return <Chip label={value} size="small" sx={{ height: 20, color: style[0], bgcolor: style[1], fontSize: 9 }} /> }
+export function PriorityBadge({ value }) { const colors = { High: '#EF4444', Medium: '#6366F1', Low: '#3B82F6' }; return <Chip icon={<Box component="span" sx={{ width: 5, height: 5, borderRadius: '50%', bgcolor: colors[value] }} />} label={value} size="small" sx={{ height: 20, color: colors[value], bgcolor: `${colors[value]}12`, fontSize: 9, '& .MuiChip-icon': { ml: .7 } }} /> }

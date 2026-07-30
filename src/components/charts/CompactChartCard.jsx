@@ -1,0 +1,2 @@
+﻿import { Box, Paper, Stack, Typography } from '@mui/material'
+export function CompactChartCard({ title, subtitle, action, children }) { return <Paper sx={{ p: 1.5, height: '100%' }}><Stack direction="row" justifyContent="space-between" alignItems="flex-start" sx={{ mb: 1.25 }}><Box><Typography variant="h4">{title}</Typography>{subtitle && <Typography variant="caption" color="text.secondary">{subtitle}</Typography>}</Box>{action}</Stack>{children}</Paper> }

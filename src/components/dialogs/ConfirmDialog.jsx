@@ -1,0 +1,3 @@
+﻿import { Button, Dialog, DialogActions, DialogContent, DialogTitle, Typography } from '@mui/material'
+export function ConfirmDialog({ open, title = 'Delete record?', description, onClose, onConfirm }) { return <Dialog open={open} onClose={onClose} maxWidth="xs" fullWidth><DialogTitle>{title}</DialogTitle><DialogContent><Typography variant="body2" color="text.secondary">{description || 'This action cannot be undone.'}</Typography></DialogContent><DialogActions><Button color="inherit" onClick={onClose}>Cancel</Button><Button color="error" variant="contained" onClick={onConfirm}>Delete</Button></DialogActions></Dialog> }
+
